@@ -84,8 +84,8 @@ jupyter notebook NLP_MIDTERM.ipynb
 
 | Model | Macro-F1 (Test) | Accuracy (Test) |
 |---|---|---|
-| TF-IDF + Logistic Regression | _isi dari Cell 9_ | _isi dari Cell 9_ |
-| BiLSTM | _isi dari Cell 15_ | _isi dari Cell 15_ |
+| TF-IDF + Logistic Regression | 0.9324	 | 0.9333 |
+| BiLSTM | 0.9085	 | 0.9098 |
 
 > Isi setelah notebook dijalankan. Detail per-class F1 & confusion matrix ada di Cell 9 dan 15.
 
